@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Tend your inner fire. &#128293;</title>
+<title>Tend your inner fire. Small Business Saturday. &#128293;</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
@@ -104,7 +104,7 @@ section:has(+ #checkout){padding-bottom:0}
 .hero .micro{margin-top:1.05rem}
 
 @media (min-width:760px){
-  .cards.six{grid-template-columns:1fr 1fr}
+  .cards.six,.cards.pair{grid-template-columns:1fr 1fr}
   .prices{grid-template-columns:1fr 1fr}
 }
 @media (min-width:1040px){
@@ -178,6 +178,14 @@ section:has(+ #checkout){padding-bottom:0}
 .accordion-item summary::after{content:"+";font-family:"Playfair Display",Georgia,serif;font-size:1.4rem;color:var(--coral);margin-left:16px;transition:transform .2s ease;flex-shrink:0}
 .accordion-item[open] summary::after{transform:rotate(45deg)}
 .accordion-item .a-body{padding:0 4px 20px;font-size:.98rem;max-width:640px}
+.vsl{margin:1.5rem auto 1.2rem;max-width:40rem}
+.vsl video{width:100%;max-height:min(68vh,480px);object-fit:contain;border-radius:18px;background:#3A2A22;display:block}
+.vsl-note{font-family:Inter,system-ui,sans-serif;font-size:14px;margin:12px 0 0}
+.vsl-note a,.bonus a{text-decoration:underline}
+.value-list{display:grid;gap:10px;margin:1.4em auto;max-width:36rem;text-align:left}
+.value-list div{display:flex;justify-content:space-between;gap:16px;align-items:baseline;font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.35;padding:14px 18px;background:var(--sand);color:var(--rust);border-radius:14px}
+.value-list .total{background:var(--shell);font-weight:600}
+.micro + .btn{margin-top:1.25rem}
 @media (max-width:680px){
   .path-card.featured{transform:none}
   .path-card.featured .badge{position:static;display:inline-block;margin:0 0 12px}
@@ -186,6 +194,7 @@ section:has(+ #checkout){padding-bottom:0}
   .blend-list .item{background:var(--shell);border-radius:14px;padding:18px 16px;text-align:center}
   .blend-list .item .dot{width:44px;height:44px;border-radius:50%;margin:0 auto 10px;background:var(--paper);border:1.5px solid var(--coral);display:flex;align-items:center;justify-content:center;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:1.1rem;color:var(--rust)}
   .blend-list .item span{font-family:Inter,system-ui,sans-serif;font-size:.82rem;font-weight:600;color:var(--rust)}
+  .value-list div{flex-direction:column;align-items:flex-start;gap:4px}
 }
 </style>
 </head>
@@ -206,17 +215,17 @@ section:has(+ #checkout){padding-bottom:0}
 <main>
 <section class="hero rust">
   <div class="wrap narrow">
-    <p class="eyebrow"><strong>BLACK FRIDAY SPECIAL · $47 + 2 free workshops!</strong></p>
+    <p class="eyebrow"><strong>SMALL BUSINESS SATURDAY · BLACK FRIDAY OFFER EXTENDED</strong></p>
     <h1>Tend your inner fire.</h1>
     <h2>A buffer for the holidays. A fresh start for the new year.</h2>
-    <p>A Black Friday launch just for Anna's community: a relaunch of the latest and greatest version of her 21-day self-care course, at a lower price than the public launch.</p>
+    <p>Black Friday opened this price to Anna's community. For Small Business Saturday, that same offer stays open: the relaunch of her 21-day self-care course, still lower than the public launch.</p>
     <p>As the year draws to a close, give yourself a little space to breathe, take stock, and turn your attention back to yourself.</p>
     <p>Through simple daily invitations to breathe, move, reflect, clear space, and listen to your heart, you'll explore what it means to care for yourself in ways that fit your actual life.</p>
     <p>Start now, take what you need through the holidays, and carry the practice with you into the new year.</p>
-    <p class="bonus">Included free: two live workshops on Zoom with Anna, plus the recordings. November 28 and December 19, 11:00&nbsp;AM&nbsp;–&nbsp;12:30&nbsp;PM ET. Normally an $80 value outside of my network.</p>
-    <p>$47 is for her existing community, through Black Friday. After that, the course goes out to the public and the price goes up.</p>
+    <p class="bonus">Included at the same $47: both Coming Home workshops (normally $80 outside of my network) and the <a href="#catch-your-breath">Catch Your Breath Kit</a> (ordinarily $9).</p>
+    <p>$47 is the community price, extended through Small Business Saturday. After that, the course goes out to the public and the price goes up.</p>
     <a class="btn btn-sand" href="#checkout" id="signup-link">Get instant access for $47</a>
-    <p class="micro">Community price through Black Friday · Normally an $80 value outside of my network · Recordings included</p>
+    <p class="micro">Community price through Small Business Saturday · Workshops and Catch Your Breath included · Recordings included</p>
   </div>
 </section>
 
@@ -454,10 +463,10 @@ section:has(+ #checkout){padding-bottom:0}
 <section class="shell">
   <div class="wrap">
     <div class="narrow center">
-      <p class="eyebrow">Included free for Black Friday</p>
+      <p class="eyebrow">Included with the $47</p>
       <h2>Two live Zoom workshops with Anna, plus the recordings</h2>
       <p>If you would like more personal help with regular self-care through the end of the year and beyond, Coming Home is a special series of Zoom workshops in November and December. They are here to help you move through the end of the year and into the new year with more calm, poise, and balance.</p>
-      <p>For this Black Friday launch, just for Anna's community, both remaining workshops are included free when you purchase Inner Fire. Outside of my network, one workshop is normally $47, and both together are normally $80. Live on Zoom with Anna. If you can't make it live, you receive the recording.</p>
+      <p>For this community offer, extended through Small Business Saturday, both remaining workshops are included when you purchase Inner Fire. Outside of my network, one workshop is normally $47, and both together are normally $80. Live on Zoom with Anna. If you can't make it live, you receive the recording.</p>
     </div>
   </div>
 </section>
@@ -477,7 +486,7 @@ section:has(+ #checkout){padding-bottom:0}
       <div class="meta-chip" style="background:rgba(242,237,226,.08);border-color:rgba(242,237,226,.25);color:var(--sand)">Normally $80 outside of my network</div>
     </div>
     <a class="btn btn-sand" href="#checkout">Get instant access for $47</a>
-    <p class="cta-note" style="color:var(--sky)">Both workshops are included free with the Black Friday course, normally an $80 value outside of my network. Live on Zoom with Anna, plus the recordings.</p>
+    <p class="cta-note" style="color:var(--sky)">Both workshops are included with the Small Business Saturday offer, normally an $80 value outside of my network. Live on Zoom with Anna, plus the recordings.</p>
   </div>
 </section>
 
@@ -518,7 +527,7 @@ section:has(+ #checkout){padding-bottom:0}
 <section class="rust">
   <div class="wrap center">
     <div class="section-title" style="color:var(--shell)">Both gatherings are included</div>
-    <p class="section-lede center">October 17 has concluded. Two gatherings remain, each live on Zoom with Anna from 11:00 AM to 12:30 PM ET. For Black Friday, you receive both, plus the recordings.</p>
+    <p class="section-lede center">October 17 has concluded. Two gatherings remain, each live on Zoom with Anna from 11:00 AM to 12:30 PM ET. Through Small Business Saturday, you receive both, plus the recordings.</p>
     <div class="tide-row">
       <div class="tide-node is-past">
         <div class="moon">🌘</div>
@@ -539,7 +548,7 @@ section:has(+ #checkout){padding-bottom:0}
         <div class="status">Included</div>
       </div>
     </div>
-    <p style="margin-top:48px;font-size:1rem">Outside of my network, one workshop is normally $47. Both workshops purchased together are normally $80. For this community Black Friday launch, both are included free with the course, and so are the recordings.</p>
+    <p style="margin-top:48px;font-size:1rem">Outside of my network, one workshop is normally $47. Both workshops purchased together are normally $80. For this community offer, extended through Small Business Saturday, both are included with the course, and so are the recordings.</p>
   </div>
 </section>
 
@@ -559,7 +568,7 @@ section:has(+ #checkout){padding-bottom:0}
         <div class="label path-label">Live on Zoom</div>
         <h3>December 19</h3>
         <div class="amount">Included</div>
-        <p class="desc">The second gathering, also with Anna, 11:00&nbsp;AM&nbsp;–&nbsp;12:30&nbsp;PM ET. Both dates together are normally $80 outside of my network, and they are included free for Black Friday, plus the recordings.</p>
+        <p class="desc">The second gathering, also with Anna, 11:00&nbsp;AM&nbsp;–&nbsp;12:30&nbsp;PM ET. Both dates together are normally $80 outside of my network, and they are included with the Small Business Saturday offer, plus the recordings.</p>
       </div>
     </div>
   </div>
@@ -587,11 +596,11 @@ section:has(+ #checkout){padding-bottom:0}
     <div class="section-title">Good to know</div>
     <details class="accordion-item" open>
       <summary>How often does this run?</summary>
-      <div class="a-body">Once a month, live on Zoom with Anna, from 11:00 AM to 12:30 PM ET. October 17 has concluded. The remaining dates are November 28 and December 19. Both are included free with the Black Friday course, and you receive the recordings.</div>
+      <div class="a-body">Once a month, live on Zoom with Anna, from 11:00 AM to 12:30 PM ET. October 17 has concluded. The remaining dates are November 28 and December 19. Both are included with the Small Business Saturday offer, and you receive the recordings.</div>
     </details>
     <details class="accordion-item">
       <summary>Do I get one workshop or both?</summary>
-      <div class="a-body">Both. Outside of my network, one workshop is normally $47, and both workshops purchased together are normally $80. For this Black Friday launch, just for her community, November 28 and December 19 are included free, plus the recordings.</div>
+      <div class="a-body">Both. Outside of my network, one workshop is normally $47, and both workshops purchased together are normally $80. For this community offer, extended through Small Business Saturday, November 28 and December 19 are included, plus the recordings.</div>
     </details>
     <details class="accordion-item">
       <summary>What if I can't make it live?</summary>
@@ -608,29 +617,251 @@ section:has(+ #checkout){padding-bottom:0}
   </div>
 </section>
 
+<section class="shell" id="catch-your-breath">
+  <div class="wrap narrow">
+    <p class="eyebrow">Small Business Saturday</p>
+    <h2>The same $47 now includes Catch Your Breath.</h2>
+    <p>Black Friday opened this price to the people who already know Anna's work. Small Business Saturday keeps it open one more day, and adds a second course.</p>
+    <p>This stretch of the year is when these tools earn their keep. The gatherings stack up. The lists get longer. Everyone seems to need something, and the nervous system rarely gets a turn. A practice you can use in a few minutes, in the kitchen or the car or the quiet after everyone leaves, is how you stay present for the season instead of just getting through it.</p>
+    <p>Inner Fire is the longer arc: twenty-one days of noticing, breathing, clearing, and listening. Catch Your Breath is the kit for the moment that is already happening. The Coming Home workshops are the live rooms in between. One season. One price.</p>
+    <p>Small Business Saturday is personal here. Anna is a small business owner. This practice is her living, and the way she keeps showing up for her community directly, the way a small business does. Extending the offer through today is her way of leaving the door open, and of letting support for that practice be part of the care.</p>
+    <p class="emph"><strong>Catch Your Breath is included with your $47. On its own, the kit is $9.</strong></p>
+  </div>
+</section>
+
+<section class="rust">
+  <div class="wrap center">
+    <p class="label" style="color:var(--sky);margin-bottom:20px">Included with your $47</p>
+    <h2>Catch Your Breath in a Crazy World</h2>
+    <p style="font-size:1.15rem;max-width:40rem;margin:28px auto 0">Discover 3 simple breathing rituals, a 10-minute masterclass, and a printable cheat-sheet, to build calm, clarity, and resilience anytime, anywhere. For Small Business Saturday, the whole kit comes with Inner Fire.</p>
+    <div class="vsl">
+      <p>Watch this quick video to feel what this shift can do for you:</p>
+      <video controls playsinline preload="metadata">
+        <source src="https://assets.cdn.filesafe.space/jNqy5QsBJRJ9cjslwRNp/media/69b04f84bfc81f421c4ee994.mov" type="video/quicktime">
+        <source src="https://assets.cdn.filesafe.space/jNqy5QsBJRJ9cjslwRNp/media/69b04f84bfc81f421c4ee994.mov" type="video/mp4">
+        Your browser cannot play this video. Use the direct link below.
+      </video>
+      <p class="vsl-note">If playback doesn't start, <a href="https://assets.cdn.filesafe.space/jNqy5QsBJRJ9cjslwRNp/media/69b04f84bfc81f421c4ee994.mov" target="_blank" rel="noopener noreferrer">watch the video in a new tab</a>.</p>
+    </div>
+    <div class="meta-row">
+      <div class="meta-chip" style="background:rgba(242,237,226,.08);border-color:rgba(242,237,226,.25);color:var(--sand)">Instant digital access</div>
+      <div class="meta-chip" style="background:rgba(242,237,226,.08);border-color:rgba(242,237,226,.25);color:var(--sand)">Works in under 2 minutes</div>
+      <div class="meta-chip" style="background:rgba(242,237,226,.08);border-color:rgba(242,237,226,.25);color:var(--sand)">Included with your $47</div>
+    </div>
+    <div class="value-list">
+      <div><span>10-minute video masterclass</span><span>$47 value</span></div>
+      <div><span>3 guided audio practices</span><span>$67 value</span></div>
+      <div><span>Quick reference cheat-sheet</span><span>$27 value</span></div>
+      <div><span>3-day email mini-course</span><span>$37 value</span></div>
+      <div><span>Personal text support</span><span>$97 value</span></div>
+      <div class="total"><span>Yours today, with Inner Fire</span><span>Included</span></div>
+    </div>
+    <p class="micro">On its own, the kit is $9. For Small Business Saturday, it is part of the $47.</p>
+    <a class="btn btn-sand" href="#checkout">Get instant access for $47</a>
+    <p class="cta-note">Instant access, the 3-day mini-course, and text support, included with the course.</p>
+  </div>
+</section>
+
+<section class="sand">
+  <div class="wrap">
+    <div class="narrow">
+      <h2>Meet Anna</h2>
+      <h3>Your guide through life's transitions</h3>
+    </div>
+    <div class="host-editorial">
+      <div class="host-photo-wrap">
+        <div class="host-photo"><img src="https://assets.cdn.filesafe.space/jNqy5QsBJRJ9cjslwRNp/media/684dd3a28bc25a3f9d44af4d.png" alt="Anna, your breathwork guide"></div>
+        <span class="host-photo-label">Your guide</span>
+      </div>
+      <div class="host-text">
+        <p class="bio">I believe we are all here to connect to our inner purpose and make our unique magic happen. Through the practices of self-love, breathwork, movement and conscious choice, I create spaces of compassion that foster self-acceptance and self awareness.</p>
+        <p class="bio">I believe we are each whole, extraordinary beings with sacred opportunities for growth and self reclamation in every moment. It is my intention to support the blossoming, growth and unfoldment of the sacred, conscious self within each one of us, one step at a time.</p>
+        <p class="bio">Anna started her healing path in 2001 and has helped people through transitions big and small for over twenty years. Whether you are navigating major life changes or a series of small shifts, Anna's work offers a soft place for you to land.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="shell">
+  <div class="wrap narrow">
+    <h2>The overwhelm problem</h2>
+    <p class="quote">Life feels like a non-stop sprint. Notifications ping, to-do lists grow, and by evening you're running on empty, mentally, physically, emotionally.</p>
+    <p>You've tried meditation apps, yoga videos, journaling… but nothing seems to stick. When stress hits, you need a fast, foolproof reset, not another 30-minute ritual you'll skip.</p>
+    <p><strong>Sound familiar?</strong> You're not alone, and you're definitely not broken. You just need the right tool, one that works with your busy life, not against it.</p>
+    <p class="section-cta"><a class="btn btn-rust" href="#checkout">Get instant access for $47</a></p>
+  </div>
+</section>
+
+<section class="sand">
+  <div class="wrap">
+    <div class="narrow">
+      <h2>Your breath is the solution</h2>
+      <p>Imagine having a portable calm button in your body, ready to press whenever overwhelm strikes. You don't need fancy gadgets or hours of practice. The key? Your breath.</p>
+      <p>The Catch Your Breath Kit gives you everything you need to:</p>
+    </div>
+    <div class="cards pair">
+      <article class="card">
+        <h3>Drop stress in under 2 minutes</h3>
+        <p>Perfect for busy schedules and urgent moments.</p>
+      </article>
+      <article class="card">
+        <h3>Anchor into presence</h3>
+        <p>No matter how hectic your day gets.</p>
+      </article>
+      <article class="card">
+        <h3>Transform fear and anxiety</h3>
+        <p>Into grounded confidence and clarity.</p>
+      </article>
+      <article class="card">
+        <h3>Sleep better at night</h3>
+        <p>Quiet your mind when it's time to rest.</p>
+      </article>
+    </div>
+    <p class="closing narrow">And you'll start feeling the shift in minutes, not months.</p>
+  </div>
+</section>
+
 <section class="shell">
   <div class="wrap">
     <div class="narrow">
-      <h2>Black Friday, just for this community</h2>
-      <p>This is a relaunch of the latest and greatest version of the 21-day self-care course. Anna is opening it first to her existing community.</p>
-      <p>$47 is lower than the price when the course goes out to the public. After Black Friday, that public price is higher.</p>
-      <p>Your $47 also includes two popular Coming Home workshops, live on Zoom with Anna, plus the recordings. Normally an $80 value outside of my network.</p>
+      <h2>What's inside your Catch Your Breath Kit</h2>
+    </div>
+    <div class="cards six">
+      <article class="card">
+        <h3>Core video masterclass (10 min)</h3>
+        <p>Learn "Your Breath Is Your Connection to Life," the exact foundational practice that underpins the full Breathing 101 system. This alone could change how you handle stress forever.</p>
+      </article>
+      <article class="card">
+        <h3>3 guided audio practices</h3>
+        <ul>
+          <li><strong>Fundamentals Breath:</strong> Reset your nervous system and drop stress in moments.</li>
+          <li><strong>Spirit Connection Breath:</strong> Tap into deeper presence and spiritual alignment.</li>
+          <li><strong>Fear-Release Breath:</strong> Transform anxiety and fear into grounded confidence.</li>
+        </ul>
+        <p class="invite">Use these anywhere: at your desk, during breaks, or in a quiet corner when you need a reset.</p>
+      </article>
+      <article class="card">
+        <h3>Cheat-sheet and workbook (PDF)</h3>
+        <p>One-page quick reference for all three practices, plus journal prompts to track your mind-body shifts. Print it, save it to your phone, stick it on your fridge. Your portable calm guide.</p>
+      </article>
+      <article class="card">
+        <h3>3-day email mini-course</h3>
+        <p>A daily micro-lesson and a friendly reminder to practice. It keeps you on track without overwhelming your inbox.</p>
+      </article>
+      <article class="card">
+        <h3>Text support</h3>
+        <p>Text your questions anytime for quick, personalized tips and encouragement from the breath coach. It's like having a wellness mentor in your pocket.</p>
+      </article>
+      <article class="card">
+        <h3>Early access</h3>
+        <p>An early-access invitation to the private breathwork community when it launches.</p>
+      </article>
+    </div>
+    <p class="section-cta"><a class="btn btn-rust" href="#checkout">Get instant access for $47</a></p>
+  </div>
+</section>
+
+<section class="sand">
+  <div class="wrap">
+    <div class="narrow">
+      <h2>Why this works</h2>
+    </div>
+    <div class="cards pair">
+      <article class="card">
+        <h3>Immediate results</h3>
+        <p>Feel noticeably calmer in under 10 minutes. Some people feel it in 30 seconds.</p>
+      </article>
+      <article class="card">
+        <h3>Real value</h3>
+        <p>Video, audio, workbook, emails, and text support. On its own the kit is $9, less than a couple of coffees. Today it is included with Inner Fire.</p>
+      </article>
+      <article class="card">
+        <h3>Fits your real life</h3>
+        <p>Use it at your desk, in line at the grocery store, or when you can't fall asleep.</p>
+      </article>
+      <article class="card">
+        <h3>A true starting point</h3>
+        <p>Master these core rituals, then go further with Breathing 101 at a special rate. Or stay with Inner Fire and let the kit be the thing you reach for between lessons.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="shell" id="breath-faq">
+  <div class="wrap">
+    <div class="section-title">Common questions</div>
+    <details class="accordion-item">
+      <summary>What if I've never done breathwork before?</summary>
+      <div class="a-body">Perfect. This Catch Your Breath Kit is designed for complete beginners. Anna's teaching style is gentle, clear, and assumes zero prior experience. You'll be guided step by step through each practice.</div>
+    </details>
+    <details class="accordion-item">
+      <summary>How much time do I need to invest?</summary>
+      <div class="a-body">The beauty of this system is its flexibility. The core practices take just 1–3 minutes once you learn them. The initial video is 10 minutes, and you can learn the basics in one sitting.</div>
+    </details>
+    <details class="accordion-item">
+      <summary>What if meditation doesn't work for me?</summary>
+      <div class="a-body">This isn't traditional meditation. These are active breathing techniques that give your mind something to focus on. Many people who struggle with meditation find breathwork much more accessible and effective.</div>
+    </details>
+    <details class="accordion-item">
+      <summary>Can I really do this anywhere?</summary>
+      <div class="a-body">Absolutely. These practices are designed to be discreet and portable. You can do them in a chair, during breaks, or in any quiet moment. No special position or environment required.</div>
+    </details>
+    <details class="accordion-item">
+      <summary>What if it doesn't work for me?</summary>
+      <div class="a-body">The kit is part of this $47 purchase, so the promise on this page applies. Try everything. If you don't feel a real shift, email Anna by January 1, 2027, and she will refund you. You have nothing to lose except your overwhelm.</div>
+    </details>
+  </div>
+</section>
+
+<section class="sand">
+  <div class="wrap narrow">
+    <h2>What people are saying</h2>
+    <p class="quote">Anna is the best! She always brings so much positive and warm energy into the room and truly loves what she does. I would recommend her to anyone. Such an inspiration.</p>
+    <p class="micro">Christina Breza, Actor</p>
+    <p class="quote">I had the enormous pleasure of receiving the power of what Anna Brooke is providing the world. A pure blessing of light and beauty.</p>
+    <p class="micro">Bryan Winston, Executive Coach</p>
+    <p class="section-cta"><a class="btn btn-rust" href="#checkout">Get instant access for $47</a></p>
+  </div>
+</section>
+
+<section class="rust">
+  <div class="wrap narrow center">
+    <h2>Ready for your Catch Your Breath Kit?</h2>
+    <p>Life's complicated enough. Let's make calm simple.</p>
+    <div class="price-card" style="text-align:left;margin:1.6em 0">
+      <h3>100% risk-free</h3>
+      <p>Try the Catch Your Breath Kit as part of this offer. If you don't feel a real shift in your stress levels, email Anna by January 1, 2027, for a full refund. You have nothing to lose except your overwhelm.</p>
+    </div>
+    <p><strong>Your nervous system is waiting for relief. Your peace of mind is just one breath away.</strong></p>
+    <a class="btn btn-sand" href="#checkout">Get instant access for $47</a>
+    <p class="cta-note">Instant access, the 3-day mini-course, and text support, included with the course.</p>
+    <p class="invite">Every inhale holds the power to reset your nervous system. Don't let another day of this season pass feeling overwhelmed, when relief can be one breath away. The kit is included with Inner Fire for Small Business Saturday.</p>
+  </div>
+</section>
+
+<section class="shell">
+  <div class="wrap">
+    <div class="narrow">
+      <h2>Small Business Saturday, for this community</h2>
+      <p>This is a relaunch of the latest and greatest version of the 21-day self-care course. Anna opened it first to her existing community on Black Friday. The price holds through Small Business Saturday.</p>
+      <p>$47 is lower than the price when the course goes out to the public. After Small Business Saturday, that public price is higher.</p>
+      <p>Your $47 also includes two Coming Home workshops, live on Zoom with Anna, plus the recordings, and the Catch Your Breath Kit. The workshops are normally an $80 value outside of my network. On its own, the kit is $9.</p>
     </div>
     <div class="prices">
       <article class="price-card featured">
-        <h3>Community Black Friday launch</h3>
+        <h3>Small Business Saturday</h3>
         <p class="price">$47</p>
-        <p class="price-sub"><strong>Course + two live workshops</strong></p>
-        <p>The relaunched 21-day course, two live Zoom workshops with Anna (normally an $80 value outside of my network), and the recordings. For her community, through Black Friday.</p>
+        <p class="price-sub"><strong>Course, workshops, and Catch Your Breath</strong></p>
+        <p>The relaunched 21-day course, two live Zoom workshops with Anna (normally an $80 value outside of my network), the recordings, and the Catch Your Breath Kit (ordinarily $9). For her community, through Small Business Saturday.</p>
       </article>
       <article class="price-card later">
-        <h3>After Black Friday</h3>
+        <h3>After Small Business Saturday</h3>
         <p class="price-sub"><strong>Public launch, higher price</strong></p>
-        <p>When the course opens beyond this community, the price goes up. The $47 offer, with both workshops included free, ends with Black Friday.</p>
+        <p>When the course opens beyond this community, the price goes up. The $47 offer, with the workshops and Catch Your Breath included, ends with Small Business Saturday.</p>
       </article>
     </div>
     <div class="narrow offer">
-      <h3>Your $47 Black Friday access includes</h3>
+      <h3>Your $47 includes</h3>
       <ul>
         <li>The relaunch of the latest 21-day self-care course.</li>
         <li>Immediate login access to all 21 lessons.</li>
@@ -638,8 +869,9 @@ section:has(+ #checkout){padding-bottom:0}
         <li>A guided five-minute breathing track.</li>
         <li>A gentle stretching video with Anna.</li>
         <li>Journaling prompts and reflection exercises.</li>
-        <li>Two live workshops on Zoom with Anna: November 28 and December 19, 11:00&nbsp;AM&nbsp;–&nbsp;12:30&nbsp;PM ET, included free. Normally $47 for one, or $80 for both together, outside of my network.</li>
+        <li>Two live workshops on Zoom with Anna: November 28 and December 19, 11:00&nbsp;AM&nbsp;–&nbsp;12:30&nbsp;PM ET. Normally $47 for one, or $80 for both together, outside of my network.</li>
         <li>The recording of each live workshop.</li>
+        <li>The Catch Your Breath Kit, included at this same price: a 10-minute video masterclass, three guided audio practices, a printable cheat-sheet and workbook, a 3-day email mini-course, and personal text support. On its own, the kit is $9.</li>
       </ul>
     </div>
     <p class="section-cta"><a class="btn btn-rust" href="#checkout">Get instant access for $47</a></p>
@@ -687,11 +919,13 @@ section:has(+ #checkout){padding-bottom:0}
     <p>Some of the later lessons explore the heart, gratitude, inner guidance, and prayer.</p>
     <p>You're welcome to engage with what feels meaningful to you and leave aside what doesn't.</p>
     <h3>Are the Coming Home workshops really included?</h3>
-    <p>Yes. Black Friday includes two live workshops on Zoom with Anna, November 28 and December 19, 11:00&nbsp;AM&nbsp;–&nbsp;12:30&nbsp;PM ET, plus the recordings. Outside of my network, one workshop is normally $47 and both together are normally $80.</p>
+    <p>Yes. The Small Business Saturday offer includes two live workshops on Zoom with Anna, November 28 and December 19, 11:00&nbsp;AM&nbsp;–&nbsp;12:30&nbsp;PM ET, plus the recordings. Outside of my network, one workshop is normally $47 and both together are normally $80.</p>
     <h3>What if I can't make a live workshop?</h3>
     <p>You'll receive the recording.</p>
+    <h3>Is the Catch Your Breath Kit included?</h3>
+    <p>Yes. It comes with the course at the same $47. On its own, the kit is $9. You get the 10-minute masterclass, three guided audio practices, the cheat-sheet and workbook, the 3-day email mini-course, and text support.</p>
     <h3>Will $47 last?</h3>
-    <p>$47 is the Black Friday price for Anna's existing community, and it is lower than the public launch. After Black Friday, the course goes out to the public and the price goes up.</p>
+    <p>$47 is the community price from Black Friday, extended through Small Business Saturday, and it is lower than the public launch. After Small Business Saturday, the course goes out to the public and the price goes up.</p>
     <h3>What if the course isn't right for me?</h3>
     <p>Simply email me at <a class="mail" href="mailto:anna@annabrookehealing.com">anna@annabrookehealing.com</a> by January 1, 2027, and let me know why.</p>
     <p>I'll refund your purchase.</p>
@@ -710,9 +944,9 @@ section:has(+ #checkout){padding-bottom:0}
     <p>Let these 21 days be a place to return to when the season asks a lot of you.</p>
     <p>And when the new year arrives, carry that practice with you.</p>
     <p class="invite">Your light has not gone out. It may just need tending.</p>
-    <p>This Black Friday launch is for Anna's community: the relaunched course at $47, two live Zoom workshops with Anna (normally an $80 value outside of my network), and the recordings. After Black Friday, the public price is higher.</p>
+    <p>This offer started on Black Friday for Anna's community, and it is extended through Small Business Saturday: the relaunched course at $47, two live Zoom workshops with Anna (normally an $80 value outside of my network), the recordings, and the Catch Your Breath Kit. After Small Business Saturday, the public price is higher.</p>
     <a class="btn btn-sand" href="#checkout">Get instant access for $47</a>
-    <p class="micro">Community price through Black Friday · Normally an $80 value outside of my network · Recordings included</p>
+    <p class="micro">Community price through Small Business Saturday · Workshops and Catch Your Breath included · Recordings included</p>
     <p>Questions? Email <a class="mail" href="mailto:anna@annabrookehealing.com">anna@annabrookehealing.com</a></p>
   </div>
 </section>
